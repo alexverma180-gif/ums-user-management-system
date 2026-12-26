@@ -4,6 +4,8 @@ A responsive user-management dashboard concept with a polished people directory,
 
 **Live demo:** https://alexverma180-gif.github.io/ums-user-management-system/
 
+![Northstar UMS people dashboard](screenshots/dashboard.webp)
+
 ## Preview locally
 
 Open `frontend/index.html` in a modern browser. The demo works without a build step or server. People you add or update are saved in that browser's local storage.
