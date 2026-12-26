@@ -2,6 +2,8 @@
 
 A responsive user-management dashboard concept with a polished people directory, live search and filters, invitation flow, member status actions, and browser-local persistence.
 
+**Live demo:** https://alexverma180-gif.github.io/ums-user-management-system/
+
 ## Preview locally
 
 Open `frontend/index.html` in a modern browser. The demo works without a build step or server. People you add or update are saved in that browser's local storage.
